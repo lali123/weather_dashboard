@@ -20,6 +20,25 @@ Interaktív adatvizualizációs dashboard 6 magyarországi állomás (Debrecen, 
 * **Adatforrás:** Open-Meteo Historical Weather API (ERA5, 2023–2025)
 * **Eszközök:** Python, HoloViz Panel, Plotly, cmocean, Tabulator, Pandas, Parquet
 
+1. **Virtuális környezet létrehozása, aktiválása és a függőségek telepítése:**
+     ```bash
+     pip install -r requirements.txt
+     ```
+
+2. **Adatok letöltése és előfeldolgozása** *(ha a `data/` mappa még nem tartalmazza a `.parquet` fájlokat)*:
+   ```bash
+   python prepare_data.py
+   ```
+
+3. **Dashboard elindítása:**
+   ```bash
+   panel serve app.py --show
+   ```
+   *(Alternatív indítás: `python -m panel serve app.py --show`)*  
+   Az alkalmazás a `http://localhost:5006/app` címen nyílik meg a böngészőben.
+
+
+   
 ## Projekt felépítése
 
 ```text
