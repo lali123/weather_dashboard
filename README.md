@@ -1,6 +1,6 @@
 # Magyarországi Csapadékviszonyok Feltárása (2023–2025)
 
-Interaktív adatvizualizációs dashboard 6 magyarországi állomás (Debrecen, Budapest, Szeged, Pécs, Győr, Zalaegerszeg) 2023–2025 közötti csapadék- és légköri adatainak elemzéséhez. Készült a Debreceni Egyetem **Adatvizualizációs módszerek** kurzusára.
+Interaktív adatvizualizációs dashboard 6 magyarországi állomás (Debrecen, Budapest, Szeged, Pécs, Győr, Zalaegerszeg) 2023–2025 közötti csapadék- és légköri adatainak elemzéséhez.
 
 ## Vizualizációk
 
