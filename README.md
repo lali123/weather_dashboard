@@ -1,0 +1,2 @@
+# weather_dashboard
+Interaktív adatvizualizációs dashboard a magyarországi csapadékviszonyok és előrejelzési prediktorok feltárására
