@@ -2,8 +2,6 @@
 
 Interaktív, webalapú adatvizualizációs dashboard a magyarországi csapadékeloszlás, csapadékintenzitás és a légköri előrejelző változók feltárására 6 hazai mérőállomás (Debrecen, Budapest, Szeged, Pécs, Győr, Zalaegerszeg) 2023–2025 közötti órás és napi idősorai alapján.
 
-A projekt a Debreceni Egyetem Informatikai Karának **Adatvizualizációs módszerek** kurzusára készült, szakmai fókuszában pedig kapcsolódik a *"Csapadékösszeg előrejelzések utófeldolgozása statisztikai és gépi tanuló modellek segítségével"* című diplomamunka témájához.
-
 ---
 
 ## Főbb funkciók és vizualizációk
